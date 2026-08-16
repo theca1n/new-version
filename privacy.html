@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - AYSEN ZAPTCIOGLU</title>
+    <meta name="description" content="Privacy Policy for AYSEN ZAPTCIOGLU and our applications.">
+    
+    <!-- Link Shared Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background shapes -->
+    <div class="bg-glow-container">
+        <div class="bg-glow glow-1"></div>
+        <div class="bg-glow glow-2"></div>
+        <div class="bg-glow glow-3"></div>
+    </div>
+
+    <!-- Discontinued App Alert Banner -->
+    <div class="top-banner" id="flux-warning-banner">
+        <strong>Notice:</strong> Flux Subscriptions Tracker remains available on the App Store (may be removed on September 7, 2026) but will not receive updates due to lost source code. All user data is stored locally and remains safe on your device.
+    </div>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">AYSEN ZAPTCIOGLU</a>
+        <a href="index.html" class="back-link">&larr; Back to Home</a>
+    </header>
+
+    <main class="container-narrow">
+        <article class="card policy-card">
+            <h1>Privacy Policy</h1>
+            <span class="meta">Last updated: March 2026</span>
+            
+            <p>Aysen Zaptcioglu and Can Zaptcioglu ("we", "our", or "us") operate under the legal entity <strong>AYSEN ZAPTCIOGLU</strong>. This Privacy Policy outlines our practices regarding the collection, use, and disclosure of information when you use our mobile applications on Apple iOS, including legacy projects like Flux: Subscriptions Tracker and upcoming releases such as Viaf: Money Tracker.</p>
+
+            <h2>1. Information Collection and Use</h2>
+            <p>We build our applications with a strict privacy-first philosophy. For our personal finance applications, we <strong>do not collect, harvest, store, or share</strong> any personally identifiable information (PII), device locations, or transaction databases. All financial records and settings reside exclusively on your local device storage or inside your private Apple iCloud account if iCloud synchronization is enabled.</p>
+            
+            <h2>2. Apple Standard Privacy Compliance</h2>
+            <p>In accordance with Apple's App Store Review Guidelines, we ensure that:</p>
+            <ul>
+                <li>We only request device permissions (like notifications) that are absolutely critical to the core functioning of the applications.</li>
+                <li>All user-generated databases remain sandboxed and encrypted on-device.</li>
+                <li>We do not bundle invasive third-party marketing, tracking, or analytics Software Development Kits (SDKs).</li>
+            </ul>
+
+            <h2>3. Third-party Services</h2>
+            <p>Our applications do not integrate with remote banking gateways, data brokers, or advertisement networks that extract your transaction histories. Sync services are handled strictly via Apple's native CloudKit/iCloud frameworks, ensuring that data is encrypted in transit and at rest under Apple's standard security policies.</p>
+
+            <h2>4. Security & Data Management</h2>
+            <p>Since we do not maintain centralized cloud servers for user databases, the physical security and integrity of your data depend on your Apple device settings and backups. We highly encourage locking your devices with biometric controls (Face ID / Touch ID) and enabling automated iOS backups.</p>
+
+            <h2>5. Changes to This Privacy Policy</h2>
+            <p>We may update our Privacy Policy from time to time to align with new application launches or platform updates. All modifications will be published on this page and will take effect immediately upon posting.</p>
+
+            <h2>6. Contact Us</h2>
+            <p>If you have any questions or suggestions regarding our privacy practices, please contact us via email at <a href="mailto:zaptcioglucan@gmail.com">zaptcioglucan@gmail.com</a>.</p>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 AYSEN ZAPTCIOGLU. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="support.html">Support</a>
+                <a href="terms.html">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS styling features for cards -->
+    <script>
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Use (EULA) - AYSEN ZAPTCIOGLU</title>
+    <meta name="description" content="Terms of Use and End User License Agreement for our applications.">
+    
+    <!-- Link Shared Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background shapes -->
+    <div class="bg-glow-container">
+        <div class="bg-glow glow-1"></div>
+        <div class="bg-glow glow-2"></div>
+        <div class="bg-glow glow-3"></div>
+    </div>
+
+    <!-- Discontinued App Alert Banner -->
+    <div class="top-banner" id="flux-warning-banner">
+        <strong>Notice:</strong> Flux Subscriptions Tracker remains available on the App Store (may be removed on September 7, 2026) but will not receive updates due to lost source code. All user data is stored locally and remains safe on your device.
+    </div>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">AYSEN ZAPTCIOGLU</a>
+        <a href="index.html" class="back-link">&larr; Back to Home</a>
+    </header>
+
+    <main class="container-narrow">
+        <article class="card policy-card">
+            <h1>Terms of Use (EULA)</h1>
+            <span class="meta">Last updated: March 2026</span>
+            
+            <p>By downloading, installing, or using applications published by <strong>AYSEN ZAPTCIOGLU</strong> ("we", "us", or "our"), including legacy apps like Flux: Subscriptions Tracker and active releases like Viaf: Money Tracker, you agree to be bound by these Terms of Use and End User License Agreement ("EULA").</p>
+            
+            <p>This Agreement is concluded strictly between you and AYSEN ZAPTCIOGLU, and not with Apple Inc. ("Apple"). We, not Apple, are solely responsible for the licensing, maintenance, and compliance of our applications.</p>
+
+            <h2>1. License Grant</h2>
+            <p>We grant you a non-transferable, non-exclusive license to install and run our applications on any iOS or Apple-branded products that you own or control, in accordance with the usage boundaries defined by Apple's Media Services Terms and Conditions.</p>
+
+            <h2>2. Maintenance, Support & App Discontinuation</h2>
+            <p>We are solely responsible for providing maintenance and support services for our active products. Apple has no obligation whatsoever to furnish support or maintenance. 
+            Furthermore, we reserve the right to discontinue support, update distribution, or store availability for any application at any time, without prior notice. 
+            For example, <strong>Flux: Subscriptions Tracker</strong> remains active on the App Store (may be removed on September 7, 2026) but will not receive future updates or active technical support due to a complete loss of its developer source code. Because Flux is an entirely offline application storing data locally on your device, your databases are unaffected. We assume no liability for discontinued services or updates.</p>
+
+            <h2>3. Disclaimers & No Warranties</h2>
+            <p>Our applications are provided on an "AS IS" and "AS AVAILABLE" basis, with all faults and without warranties of any kind. To the maximum extent permitted by applicable law, we disclaim all warranties, express or implied. 
+            Neither we nor Apple assume any liability for damage to your device, data corruption, or loss of financial logs resulting from app usage or unexpected service interruptions.</p>
+            
+            <h2>4. Intellectual Property</h2>
+            <p>AYSEN ZAPTCIOGLU retains all rights, title, and interest in and to our applications, source codes, logos, trademarks, and design systems. In the event of a third-party intellectual property infringement claim, we (and not Apple) are responsible for the investigation, defense, and settlement of such claims.</p>
+
+            <h2>5. Contact Information</h2>
+            <p>For questions or claims regarding our terms or active applications, please contact us at:</p>
+            <p>
+                <strong>AYSEN ZAPTCIOGLU</strong><br>
+                Email: <a href="mailto:zaptcioglucan@gmail.com">zaptcioglucan@gmail.com</a>
+            </p>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 AYSEN ZAPTCIOGLU. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS styling features for cards -->
+    <script>
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body>
+</html>
